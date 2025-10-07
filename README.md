@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # formulario-usuario
 
 ## Project setup
@@ -22,3 +23,7 @@ npm run lint
 
 ### Customize configuration
 See [Configuration Reference](https://cli.vuejs.org/config/).
+=======
+# formulario-usuarioo
+registro usuarios
+>>>>>>> 24ed6d152973c20e6e7f773784a0129f792882e8
